@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'io.playground'
-version = '1.0.1'
+version = '1.0.0'
 description = 'security-core'
 
 java {
